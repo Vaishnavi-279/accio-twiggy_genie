@@ -17,6 +17,31 @@ curl -X POST https://twiggy-genie-afrb.onrender.com/api/eval/token -H "Content-T
 
 Every call creates a new user with that profile. The token works as the MCP bearer token for 7 days. Signed-in users can also create a token under **Connect an assistant**.
 
+## Test logins
+
+- **Website:** sign up on the live app with any email address and a password of 8 or more characters. No email is sent and there is nothing to verify.
+- **MCP and API:** use the test token above. No login is needed.
+
+The first page load can take about a minute, because the free host sleeps when idle.
+
+## Feature status
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| M1 Auth and profile | Done | Address, diet, allergens, budget; every cart and order belongs to one user |
+| M2 Commerce API | Done | Filters, ETA, closed-restaurant rule, five-stage order simulator |
+| M3 MCP server | Done | 8 typed tools at `/mcp`, bearer token per user; tried from Cursor |
+| M4 Genie agent | Done | Multi-turn edits, one clarifying question, preview and "yes" before ordering |
+| M5 Guardrails in code | Done | See the table in [ARCHITECTURE.md](ARCHITECTURE.md) |
+| M6 Evals | Done | All 40 intents, results below |
+| G1 Streaming and tool trace | Done | |
+| G2 Preference memory | Done | "My usual", from past orders |
+| G3 Live tracking in the chat | Done | SSE |
+| Bonus: voice in and out | Done | Chrome or Edge |
+| Bonus: Hinglish | Done | |
+| Bonus: ideas by time of day | Done | Weather is not used |
+| Bonus: group orders | Not built | |
+
 ## Connect a client
 
 **Cursor** (`.cursor/mcp.json`):
@@ -43,7 +68,7 @@ Needs Node 22 or newer. No database setup: without `DATABASE_URL` it uses an emb
 
 ```bash
 npm install
-cp .env.example .env     # then set LLM_API_KEY
+cp .env.example .env     # then set LLM_API_KEY (backup keys are optional)
 npm run build
 npm start                # http://localhost:3000
 ```
@@ -64,7 +89,7 @@ npm start                # http://localhost:3000
 
 ## Evals
 
-`npm run eval` runs the sample intents against the running app: real HTTP, real model, real orders. It checks carts and orders against the raw dataset, not against Genie's words. Use `-- --limit 25`, `-- --ids 5,6` or `-- --base https://...` to change what runs.
+`npm run eval` runs the sample intents against the running app: real HTTP, real model, real orders. It checks carts and orders against the raw dataset, not against Genie's words. Use `-- --limit 25`, `-- --ids 5,6`, `-- --parallel 3` or `-- --base https://...` to change what runs.
 
 <!-- EVAL:START -->
 | Metric | Result |
@@ -87,7 +112,11 @@ How to read it:
 
 - Some requests cannot be met from the dataset: no chicken biryani in Delhi or Pune, no paneer biryani in Pune, no safe dessert under ₹150 in Mumbai or Hyderabad, no soy-free Chinese dish anywhere, and no "Spice House 7". There, saying so honestly (or getting a yes for a safe alternative) counts as success.
 - If Genie asks a question on a request that had enough detail, the simulated user answers once: "You choose the best one for me".
-- Latency covers all turns of an intent and includes waits caused by rate limits. Cost uses list prices, even on a free tier.
+- Latency covers all turns of an intent and includes waits caused by rate limits. Cost uses the main model's list price for every call, even on a free tier or when a backup answered.
+
+### What failed, and what changed
+
+In the first full run, 38 of 40 passed. #16 and #17 failed because the model provider timed out: Genie waited up to 60 seconds and retried the same model before trying another. Now it moves to a backup model after 12 seconds of silence, or at once on a quota error, and rests the failed model. This was checked by giving the main model a wrong key: the backup completed the order.
 
 ## Decisions worth knowing
 
@@ -99,10 +128,22 @@ How to read it:
 
 ## Extras
 
-Streaming replies with a tool trace, "my usual" from past orders, live order tracking over SSE, voice in and out, Hinglish, and ideas by time of day.
+Streaming replies with a tool trace, "my usual" from past orders, live order tracking over SSE, voice in and out (Chrome or Edge), Hinglish, and ideas by time of day.
 
 ## Deploy
 
 `render.yaml` describes the service. Create a Postgres database (for example on Neon), then set `DATABASE_URL`, `LLM_API_KEY`, `LLM_BACKUP1_API_KEY` (Gemini) and `LLM_BACKUP2_API_KEY` (OpenRouter) on the host. The backups are optional: Genie moves to the next model when one is out of quota, silent for 12 seconds or down. Tables and data load on first start.
 
-Built with AI coding tools, as the competition allows.
+## AI usage log
+
+The code in this repository was written with AI coding tools, as the competition allows. Work done with Claude Code (Claude Opus 5.6) after the first version:
+
+| Area | What the AI did | How it was checked |
+| --- | --- | --- |
+| Location and voice | Added error messages, a microphone picker and a sound-level check | In the browser, and with a recorded phrase in Chrome |
+| Genie's replies | Fixed Hinglish replies to English messages and made-up restaurant names | Replayed the same chats and compared the replies with the dataset |
+| Backup models | Added switching between providers | 8 tests, and a run with a wrong main key |
+| Evals | Added `--parallel` and ran them | Results are published as they came out, including failures |
+| Docs | Drafted and corrected this README and ARCHITECTURE.md | Claims compared with the code and data |
+
+One AI suggestion that was wrong: it read "desserts are not available in Mumbai" as a wrong answer and changed the prompt. The dataset showed Genie was right, so the change was undone.

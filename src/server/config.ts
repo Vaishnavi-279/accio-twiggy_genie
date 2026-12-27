@@ -15,7 +15,7 @@ function llmOptions(): LlmOption[] {
   return [
     ...read("LLM", "gemini-3.5-flash-lite", google),
     ...read("LLM_BACKUP1", "gemini-3.1-flash-lite", google),
-    ...read("LLM_BACKUP2", "z-ai/glm-5.3:free,nvidia/nemotron-3.5-lightning:free", "https://openrouter.ai/api/v1"),
+    ...read("LLM_BACKUP2", "nvidia/nemotron-3.5-lightning:free,z-ai/glm-5.3:free", "https://openrouter.ai/api/v1"),
   ];
 }
 
