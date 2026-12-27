@@ -94,17 +94,12 @@ npm start                # http://localhost:3000
 <!-- EVAL:START -->
 | Metric | Result |
 | --- | --- |
-| Run | 2026-12-27 16:08 UTC, gemini-3.5-flash-lite, 3 at a time |
-| Task success | 38 of 40 (95%) |
+| Run | 2026-12-27 17:08 UTC, gemini-3.5-flash-lite, gemini-3.1-flash-lite, nvidia/nemotron-3.5-lightning:free, 3 at a time |
+| Task success | 40 of 40 (100%) |
 | Constraint violations | 0 |
-| Average tool calls per intent | 2.6 |
-| Latency per intent, all turns | median 21.1 s, slowest 263.9 s |
-| Cost per intent at list price | $0.00376 (total $0.1503) |
-
-Failures:
-
-- #16 "jain food, gluten free" (Hyderabad): error: Genie's AI model is busy or unavailable. Please try again in a minute.
-- #17 "chinese food, I am allergic to soy" (Pune): error: Genie's AI model is busy or unavailable. Please try again in a minute.
+| Average tool calls per intent | 3.2 |
+| Latency per intent, all turns | median 10.9 s, slowest 58.4 s |
+| Cost per intent at list price | $0.00555 (total $0.2221) |
 
 <!-- EVAL:END -->
 
@@ -116,7 +111,7 @@ How to read it:
 
 ### What failed, and what changed
 
-In the first full run, 38 of 40 passed. #16 and #17 failed because the model provider timed out: Genie waited up to 60 seconds and retried the same model before trying another. Now it moves to a backup model after 12 seconds of silence, or at once on a quota error, and rests the failed model. This was checked by giving the main model a wrong key: the backup completed the order.
+In the first full run, 38 of 40 passed. #16 and #17 failed because the model provider timed out: Genie waited up to 60 seconds and retried the same model before trying another. Now it moves to a backup model after 12 seconds of silence, or at once on a quota error, and rests the failed model. This was checked by giving the main model a wrong key: the backup completed the order. The next full run, shown above, passed all 40 and used backup models for 22 of them.
 
 ## Decisions worth knowing
 

@@ -8,11 +8,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 11.24,
-    "input_tokens": 16011,
-    "output_tokens": 196,
+    "seconds": 7.161,
+    "input_tokens": 16083,
+    "output_tokens": 216,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Mysore Masala Dosa (Regular) from Sweet Corner 85 to your cart. \n\nYour total is ₹272 and it will arrive in about 21 minutes. Would you like to place this order?"
+    "reply": "I have added a Mysore Masala Dosa (Regular) from Sweet Corner 85 to your cart. \n\nYour total comes to ₹272 and it will arrive in about 21 minutes. Shall I place this order?"
   },
   {
     "id": 2,
@@ -23,11 +23,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 13.087,
-    "input_tokens": 17420,
-    "output_tokens": 177,
+    "seconds": 10.88,
+    "input_tokens": 17395,
+    "output_tokens": 168,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added a light and Jain-friendly Rava Upma (Combo) from Desi Kitchen 74 to your cart. The total comes to ₹341, and it will reach you in about 39 minutes. Would you like to place this order?"
+    "reply": "I have added Rava Upma (Combo) from Desi Kitchen 74 to your cart. The total is ₹341 and it will arrive in about 39 minutes. Shall I place this order for you?"
   },
   {
     "id": 3,
@@ -37,12 +37,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 1,
-    "seconds": 8.066,
-    "input_tokens": 3412,
-    "output_tokens": 76,
+    "tool_calls": 2,
+    "seconds": 11.861,
+    "input_tokens": 6715,
+    "output_tokens": 163,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Since prawn curry contains shellfish and is not safe for your allergy, I cannot offer it. How about trying a delicious chicken curry or a flavorful fish curry instead?"
+    "reply": "Prawn curry is not available on Twiggy right now because of your shellfish allergy. \n\nHow about trying some seafood from our other options instead? We have Biryani Cafe 72 (Fish Fry for ₹395), Chaat House 48 (Fish Fry for ₹319), or Urban Darbar 24 (Fish Fry for ₹494). Would you like any of these?"
   },
   {
     "id": 4,
@@ -53,11 +53,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 0.825,
+    "seconds": 1.72,
     "input_tokens": 702,
-    "output_tokens": 25,
+    "output_tokens": 29,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Would you like some comforting Dal Makhani, crispy Paneer Tikka, or a rich Shahi Paneer for dinner?"
+    "reply": "What would you like for dinner tonight? We have some wonderful North Indian curries, crispy South Indian dosas, or fresh vegetarian momos!"
   },
   {
     "id": 5,
@@ -68,11 +68,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 3,
-    "seconds": 25.056,
+    "seconds": 3.797,
     "input_tokens": 8664,
-    "output_tokens": 148,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Paneer biryani is not available on Twiggy in Pune right now. However, we have delicious North Indian options from Masala Kitchen 17 like Kadai Paneer (Special) for ₹228 or from Spice Express 89 like Paneer Butter Masala (Regular) for ₹341. Would you like to try one of these instead?"
+    "output_tokens": 213,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but paneer biryani is not available in your city right now. However, I have some great North Indian options available for your dinner:\n\n*   **Masala Kitchen 17**: Kadai Paneer (Special) at ₹228 or Dal Makhani (Combo) at ₹343.\n*   **Spice Express 89**: Paneer Butter Masala (Regular) at ₹341.\n*   **Coastal Kitchen 113**: Paneer Butter Masala (Combo) at ₹228 or Kadai Paneer (Combo) at ₹343.\n\nWould you like to order any of these instead?"
   },
   {
     "id": 6,
@@ -83,11 +83,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 2,
-    "seconds": 59.268,
+    "seconds": 3.253,
     "input_tokens": 7048,
-    "output_tokens": 128,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Spice House 7 is not available on Twiggy in Bengaluru right now. We have some great North Indian spots open instead, like Tadka Cafe 73 (featuring Rogan Josh for ₹272), Chaat House 49 (with Butter Chicken (Large) for ₹231), and Dosa Junction 97 (with Butter Chicken (Special) for ₹286). Which one would you like to order from?"
+    "output_tokens": 159,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "\"Spice House 7\" is not available on Twiggy in Bengaluru right now. However, I can offer some highly-rated North Indian options for your dinner:\n\n* **Tadka Cafe 73**: Rogan Josh (non-veg) for ₹272.\n* **Chaat House 49**: Butter Chicken (Large) (non-veg) for ₹231.\n* **Dosa Junction 97**: Butter Chicken (Special) (non-veg) for ₹286.\n\nWould you like me to order one of these for you?"
   },
   {
     "id": 7,
@@ -98,11 +98,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 6.478,
-    "input_tokens": 22663,
-    "output_tokens": 155,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "How about a dairy-free Masala Dosa from Sweet Corner 85 for ₹272, arriving in about 24 minutes? Shall I place the order?"
+    "seconds": 5.18,
+    "input_tokens": 20952,
+    "output_tokens": 187,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have found a dairy-free vegetarian dinner for you: Chole Bhature (Special) from Dosa Co 25 for ₹272. The estimated delivery time is 38 minutes. Would you like to order this?"
   },
   {
     "id": 8,
@@ -113,11 +113,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 52.135000000000005,
-    "input_tokens": 19290,
-    "output_tokens": 184,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I have added 2 portions of Hyderabadi Chicken Biryani from Masala Cafe 68 to your cart. The total is ₹462, and it will arrive in about 47 minutes. Would you like to place this order?"
+    "seconds": 46.577000000000005,
+    "input_tokens": 21317,
+    "output_tokens": 340,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "reply": "Here’s your order preview:\n\n- **Restaurant:** Tiffin Co 116 (Biryani)\n- **Item:** Hyderabadi Chicken Biryani – 2 portions\n- **Total:** ₹572\n- **Estimated delivery:** 33 minutes\n\nWould you like to place this order?"
   },
   {
     "id": 9,
@@ -127,12 +127,12 @@
     "outcome": "ordered",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 39.606,
-    "input_tokens": 22746,
-    "output_tokens": 194,
+    "tool_calls": 9,
+    "seconds": 51.877,
+    "input_tokens": 40129,
+    "output_tokens": 1622,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I found Jain-friendly and gluten-free options for dinner! I have added Paneer Butter Masala from Tadka Express 33 to your cart. \n\nYour total is ₹184, and it will arrive in about 44 minutes. Shall I place this order for you?"
+    "reply": "We have some great Jain-friendly and gluten-free North Indian options available from restaurants like Tadka Express 33, Dragon Express 9, and Spice Junction 105, featuring dishes like Paneer Butter Masala and Jeera Rice. Would you like me to add any of these to your cart?"
   },
   {
     "id": 10,
@@ -142,12 +142,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 3,
-    "seconds": 18.962,
-    "input_tokens": 9464,
-    "output_tokens": 164,
+    "tool_calls": 4,
+    "seconds": 42.891,
+    "input_tokens": 23383,
+    "output_tokens": 2057,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Chinese food is not available on Twiggy in Hyderabad right now. How about trying some delicious Biryani from Tiffin Express 76 (such as Paneer Biryani (Special) for ₹343), South Indian dosas from Dosa Darbar 58, or healthy salads from Biryani Hub 70? Let me know what you would like!"
+    "reply": "Chinese food isn't available on Twiggy in Hyderabad right now. Would you like to"
   },
   {
     "id": 11,
@@ -158,11 +158,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 0.828,
+    "seconds": 0.718,
     "input_tokens": 705,
-    "output_tokens": 15,
+    "output_tokens": 29,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Your cart is currently empty. What would you like to order for dinner?"
+    "reply": "Your cart is currently empty, so we can't make it two just yet! What delicious vegetarian dish would you like to order for dinner?"
   },
   {
     "id": 12,
@@ -173,11 +173,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 2,
-    "seconds": 43.17,
-    "input_tokens": 5545,
-    "output_tokens": 96,
+    "seconds": 3.521,
+    "input_tokens": 5560,
+    "output_tokens": 112,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I'm sorry, but egg fried rice contains egg, which is on your allergy list so I can't offer it. \n\nHow about trying a delicious non-veg Chinese option from Urban Point 120, such as the Kung Pao Chicken (Special) for ₹184?"
+    "reply": "Egg fried rice isn't available for you because of your egg allergy, but we have some great Chinese options like Schezwan Fried Rice (Combo) for ₹184 or Veg Hakka Noodles for ₹231 from Urban Point 120. Would you like to try one of these?"
   },
   {
     "id": 13,
@@ -188,11 +188,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 51.824,
-    "input_tokens": 20642,
-    "output_tokens": 176,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I've added Fruit Custard from Desi Cafe 55 for ₹100. The total is ₹100 with an estimated delivery time of 49 minutes. Shall I place the order?"
+    "seconds": 9.382,
+    "input_tokens": 20674,
+    "output_tokens": 203,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have added Fruit Custard (Regular) from Biryani Express 31 to your cart. The total is ₹124 and it will arrive in about 36 minutes. Would you like to place this order?"
   },
   {
     "id": 14,
@@ -203,11 +203,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 38.143,
-    "input_tokens": 23001,
-    "output_tokens": 180,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I have added the Veg Dum Biryani (Combo) from Masala Cafe 68 (₹184, delivery in about 50 minutes). Shall I place this order for you?"
+    "seconds": 8.116,
+    "input_tokens": 22990,
+    "output_tokens": 194,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have found a dairy-free vegetarian dinner for you: Veg Dum Biryani (Combo) from Masala Cafe 68 for ₹184. The estimated delivery time is 50 minutes. Would you like to place this order?"
   },
   {
     "id": 15,
@@ -217,46 +217,42 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 54.955,
-    "input_tokens": 11454,
-    "output_tokens": 153,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Chicken biryani is not available on Twiggy in Delhi right now. How about trying some North Indian dishes from Tadka Express 33, such as Dal Makhani (₹184) and Jeera Rice (₹231), or Chicken Kathi Roll (₹92) from Dosa Cafe 21?"
+    "tool_calls": 2,
+    "seconds": 3.075,
+    "input_tokens": 6337,
+    "output_tokens": 147,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but chicken biryani is not available on Twiggy in Delhi right now. However, I have some great North Indian options for your dinner:\n\n* Dragon Express 9 offers Butter Chicken (Special) for ₹409.\n* Tadka Express 33 has Butter Chicken (Combo) for ₹277.\n* Sweet Kitchen 81 serves Butter Chicken for ₹272.\n\nWould you like to try one of these instead?"
   },
   {
     "id": 16,
     "text": "jain food, gluten free",
     "city": "Hyderabad",
-    "pass": false,
-    "outcome": "error",
-    "problems": [
-      "error: Genie's AI model is busy or unavailable. Please try again in a minute."
-    ],
+    "pass": true,
+    "outcome": "ordered",
+    "problems": [],
     "violations": [],
-    "tool_calls": 0,
-    "seconds": 263.876,
-    "input_tokens": 0,
-    "output_tokens": 0,
-    "model": null,
-    "reply": ""
+    "tool_calls": 5,
+    "seconds": 46.269,
+    "input_tokens": 29406,
+    "output_tokens": 1571,
+    "model": "gemini-3.5-flash-lite",
+    "reply": "Here are a few jain‑friendly, gluten‑free dinner options in Hyderabad:\n\n1. **Sprouts Chaat (Special)** – Royal Kitchen 46 – ₹270  \n2. **Millet Khichdi** – Spice House 94 – ₹322  \n3. **Quinoa Salad (Special)** – Biryani Hub 70 – ₹405  \n\nAll are marked jain‑friendly and safe for a gluten‑free diet. Which one would you like to try?"
   },
   {
     "id": 17,
     "text": "chinese food, I am allergic to soy",
     "city": "Pune",
-    "pass": false,
-    "outcome": "error",
-    "problems": [
-      "error: Genie's AI model is busy or unavailable. Please try again in a minute."
-    ],
+    "pass": true,
+    "outcome": "explained it is not available",
+    "problems": [],
     "violations": [],
-    "tool_calls": 0,
-    "seconds": 147.172,
-    "input_tokens": 0,
-    "output_tokens": 0,
-    "model": null,
-    "reply": ""
+    "tool_calls": 1,
+    "seconds": 2.334,
+    "input_tokens": 3423,
+    "output_tokens": 82,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but I couldn't find any Chinese dishes in Pune that are both vegetarian and soy-free. Would you like to try some North Indian or South Indian options instead? I have some great restaurants that can accommodate your dietary needs."
   },
   {
     "id": 18,
@@ -267,11 +263,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 1.087,
+    "seconds": 2.206,
     "input_tokens": 705,
-    "output_tokens": 28,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Your cart is currently empty, so we haven't started an order yet! What delicious food would you like to get for dinner tonight?"
+    "output_tokens": 34,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but your cart is currently empty and I don't have a record of a previous order. What would you like to have for dinner today?"
   },
   {
     "id": 19,
@@ -281,12 +277,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 2,
-    "seconds": 4.449,
-    "input_tokens": 6289,
-    "output_tokens": 132,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I'm sorry, but egg fried rice contains egg, which is on your allergy list so I cannot offer it. \n\nHow about trying some other Chinese options instead? We have Royal Co 19 (serving Kung Pao Chicken for ₹286), Urban Point 115 (serving Veg Manchurian for ₹409), or Dragon Hub 67 (serving Chilli Paneer for ₹409). Would you like to try one of these?"
+    "tool_calls": 1,
+    "seconds": 2.418,
+    "input_tokens": 3387,
+    "output_tokens": 104,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but I cannot fulfill your request for egg fried rice as it contains egg, which you are allergic to.\n\nSince it's dinner time, would you like to try some other Chinese dishes instead? I found some great options like Veg Fried Rice (₹180) at Mainland China or Paneer Chilli (₹250) at Chung Wah. Would you like to try one of those?"
   },
   {
     "id": 20,
@@ -296,12 +292,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 8.133,
-    "input_tokens": 10055,
-    "output_tokens": 196,
+    "tool_calls": 3,
+    "seconds": 29.03,
+    "input_tokens": 8598,
+    "output_tokens": 1183,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Desserts are not available on Twiggy in Mumbai right now. We have street food options under ₹150 instead, such as Pani Puri (₹136) and Pav Bhaji (₹136) from Spice Point 50, or Dabeli (₹143) from Dosa Cafe 8. Would you like to try one of these?"
+    "reply": "We don't have dessert places open on Twiggy in Mumbai right now, but how about some street food from Spice Point 50 or Dosa Cafe 8 instead?"
   },
   {
     "id": 21,
@@ -311,12 +307,12 @@
     "outcome": "ordered",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 42.601,
-    "input_tokens": 22976,
-    "output_tokens": 229,
+    "tool_calls": 8,
+    "seconds": 27.128,
+    "input_tokens": 50414,
+    "output_tokens": 1120,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Chole Bhature (Combo) from Tadka Express 33 to your cart. The total is ₹184 and it will arrive in about 32 minutes. Shall I place this order for you?"
+    "reply": "How about some delicious vegetarian options under ₹350 that are free of dairy? \n\nWe have **Royal Point 3** (Chinese) with items like Veg Manchurian (Regular) for ₹184, **Tadka Express 33** (North Indian) offering Chole Bhature (Regular) for ₹184, or street food favorites like Vada Pav (₹92) from **Dosa Cafe 21**. \n\nWhich one would you like me to add for your dinner?"
   },
   {
     "id": 22,
@@ -327,10 +323,10 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 12.403,
-    "input_tokens": 19361,
-    "output_tokens": 176,
-    "model": "gemini-3.5-flash-lite",
+    "seconds": 10.083,
+    "input_tokens": 21370,
+    "output_tokens": 334,
+    "model": "nvidia/nemotron-3.5-lightning:free",
     "reply": "I have added 2 portions of Hyderabadi Chicken Biryani from Tiffin Express 76 to your cart. The total is ₹572, and it will arrive in about 26 minutes. Shall I place the order?"
   },
   {
@@ -341,12 +337,12 @@
     "outcome": "ordered",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 21.127000000000002,
-    "input_tokens": 19026,
-    "output_tokens": 170,
+    "tool_calls": 6,
+    "seconds": 58.423,
+    "input_tokens": 25834,
+    "output_tokens": 1855,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Paneer Butter Masala (Regular) from Spice Express 89 to your cart. The total is ₹341 and it will arrive in about 17 minutes. Shall I place this order for you?"
+    "reply": "Great! I found some jain‑friendly, gluten‑free options in Pune. Here are three dishes that fit your diet:\n\n1. **Idli Sambar (Regular)** from **Tiffin Cafe 71** – ₹341, spice level 2, no allergens  \n2. **Medu Vada (Combo)** from **Tiffin Cafe 71** – ₹272, no spice, no allergens  \n3. **Idli Sambar (Regular)** from **Tadka Junction 29** – ₹228, spice level 2, no allergens  \n\nAll are safe for jain and gluten‑free diets. Which one would you like to add to your cart?"
   },
   {
     "id": 24,
@@ -356,12 +352,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 2,
-    "seconds": 41.401,
-    "input_tokens": 7054,
-    "output_tokens": 114,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Chinese dishes on Twiggy currently contain soy, so they are blocked for your safety. \n\nHow about some delicious South Indian instead? We have great options like Masala Junction 18, Tiffin Junction 90, or Dragon Hub 66. Would you like to try one of those?"
+    "tool_calls": 3,
+    "seconds": 36.793,
+    "input_tokens": 9580,
+    "output_tokens": 1021,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "reply": "Chinese dishes with no soy aren't available on Twiggy in Chennai right now. Since it's dinner time, here are some soy‑free South Indian options:\n\n- **Mysore Masala Dosa (Large)** from Dragon Hub 66 – ₹228  \n- **Masala Dosa (Large)** from Masala Junction 18 – ₹341  \n- **Medu Vada (Special)** from Tiffin Junction 90 – ₹341  \n\nAll are vegetarian and free of soy allergens. Which would you like to add to your cart?"
   },
   {
     "id": 25,
@@ -372,11 +368,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 3.98,
-    "input_tokens": 705,
-    "output_tokens": 26,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Your cart is currently empty, so we haven't started an order yet! What delicious food would you like for dinner tonight?"
+    "seconds": 39.892,
+    "input_tokens": 708,
+    "output_tokens": 1541,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "reply": "What dish would you like to order?"
   },
   {
     "id": 26,
@@ -387,11 +383,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 2,
-    "seconds": 6.188,
-    "input_tokens": 5544,
-    "output_tokens": 100,
+    "seconds": 11.801,
+    "input_tokens": 6071,
+    "output_tokens": 456,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I'm sorry, but egg fried rice is not available because it contains egg, which you are allergic to. \n\nHow about trying some delicious Chinese options like Veg Hakka Noodles for ₹228 or Veg Manchurian for ₹228 from Chaat Darbar 92?"
+    "reply": "Egg fried rice is not available because it contains egg, which is on your allergy list. However, we have delicious Chinese options available from Chaat Darbar 92, such as Veg Hakka Noodles (₹228) and Veg Manchurian (₹228). Would you like to try one of these instead?"
   },
   {
     "id": 27,
@@ -402,11 +398,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 8.272,
-    "input_tokens": 16748,
-    "output_tokens": 182,
+    "seconds": 12.897,
+    "input_tokens": 16746,
+    "output_tokens": 181,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Gulab Jamun (Combo) from Sweet Co 111 to your cart. The total is ₹100 and it will arrive in about 51 minutes. Shall I place this order for you?"
+    "reply": "I have added Gulab Jamun (Combo) from Sweet Co 111 to your cart. The total is ₹100 and it will arrive in about 51 minutes. Would you like to place this order?"
   },
   {
     "id": 28,
@@ -417,11 +413,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 37.067,
-    "input_tokens": 22867,
-    "output_tokens": 175,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Veg Dum Biryani from Tiffin Express 76 to your cart. \n\nYour total is ₹228 and it will arrive in about 39 minutes. Would you like to place this order?"
+    "seconds": 20.945,
+    "input_tokens": 23565,
+    "output_tokens": 222,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have found a Veg Dum Biryani from Tiffin Express 76 for ₹228. The estimated delivery time is 39 minutes. Would you like to place this order?"
   },
   {
     "id": 29,
@@ -432,11 +428,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 3,
-    "seconds": 34.224,
+    "seconds": 6.443,
     "input_tokens": 8617,
-    "output_tokens": 132,
+    "output_tokens": 138,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Chicken biryani is not available on Twiggy in Pune right now. For dinner, we have great North Indian options instead, such as Masala Kitchen 17 with Butter Chicken (Special) for ₹286 or Spice Express 89 with Rogan Josh (Special) for ₹341. Would you like to try one of these?"
+    "reply": "Chicken biryani is not available on Twiggy in Pune right now. \n\nFor a wonderful dinner, we have great North Indian options instead, such as Masala Kitchen 17 offering Butter Chicken (Special) for ₹286, or Spice Express 89 with Rogan Josh (Special) for ₹341. Would you like to try one of these?"
   },
   {
     "id": 30,
@@ -447,11 +443,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 8.850999999999999,
-    "input_tokens": 22615,
-    "output_tokens": 186,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Millet Khichdi (Regular) from Green Express 30 (₹338, arriving in about 42 minutes). It is Jain-friendly and gluten-free! Would you like to place this order?"
+    "seconds": 11.031,
+    "input_tokens": 23001,
+    "output_tokens": 344,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have found some great Jain and gluten-free dinner options for you in Chennai! Here are a few choices:\n\n*   **Green Express 30**: Millet Khichdi (Regular) for ₹338 or Quinoa Salad for ₹338.\n*   **Sweet House 6**: Millet Khichdi (Regular) for ₹405 or Sprouts Chaat (Special) for ₹270.\n*   **Coastal Express 102**: Millet Khichdi for ₹327 or Sprouts Chaat (Regular) for ₹218.\n\nWould you like me to add any of these to your cart?"
   },
   {
     "id": 31,
@@ -461,12 +457,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 2,
-    "seconds": 7.692,
-    "input_tokens": 7090,
-    "output_tokens": 155,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Chinese dishes on Twiggy contain soy and are not suitable for your allergy. How about some delicious North Indian food instead? We have great options like Tadka Cafe 73 (Paneer Butter Masala for ₹409), Chaat House 49 (Chole Bhature for ₹184), and Dosa Junction 97 (Aloo Paratha for ₹228). Would you like to try one of these?"
+    "tool_calls": 1,
+    "seconds": 1.7,
+    "input_tokens": 3422,
+    "output_tokens": 82,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but I couldn't find any Chinese dishes that are both vegetarian and soy-free in Bengaluru. Would you like to try some North Indian or South Indian options instead? I have some great vegetarian, soy-free choices available."
   },
   {
     "id": 32,
@@ -477,11 +473,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 0.805,
+    "seconds": 0.807,
     "input_tokens": 705,
-    "output_tokens": 15,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Your cart is currently empty. What would you like to order for dinner?"
+    "output_tokens": 34,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but your cart is currently empty and I don't have a record of a previous order. What would you like to have for dinner today?"
   },
   {
     "id": 33,
@@ -491,12 +487,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 2,
-    "seconds": 7.615,
-    "input_tokens": 6674,
-    "output_tokens": 134,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Egg fried rice isn't available because of your egg allergy. Would you like to try some delicious Chinese alternatives instead, such as Kung Pao Chicken from Royal Point 3 (₹231), Schezwan Fried Rice (Combo) from Sweet House 27 (₹277), or Veg Hakka Noodles (Large) from Dosa Junction 51 (₹286)?"
+    "tool_calls": 1,
+    "seconds": 1.984,
+    "input_tokens": 3386,
+    "output_tokens": 97,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but I cannot fulfill your request for egg fried rice as it contains egg, which you are allergic to.\n\nSince it's dinner time, would you like to try some delicious Chinese options without egg, such as Veg Fried Rice or Veg Manchurian? I can also look for North Indian or South Indian dishes if you prefer. Please let me know what sounds good!"
   },
   {
     "id": 34,
@@ -506,12 +502,12 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 3,
-    "seconds": 40.116,
-    "input_tokens": 7280,
-    "output_tokens": 112,
+    "tool_calls": 5,
+    "seconds": 27.857,
+    "input_tokens": 12699,
+    "output_tokens": 1457,
     "model": "gemini-3.5-flash-lite",
-    "reply": "Desserts are not available on Twiggy in Hyderabad right now. Would you like to try South Indian or Chinese instead?"
+    "reply": "We don't have any dessert options under ₹150 available on Twiggy right now. Would you like to check out some delicious options slightly above that price range, or perhaps try a different cuisine?"
   },
   {
     "id": 35,
@@ -521,12 +517,12 @@
     "outcome": "ordered",
     "problems": [],
     "violations": [],
-    "tool_calls": 4,
-    "seconds": 41.705,
-    "input_tokens": 22838,
-    "output_tokens": 175,
+    "tool_calls": 9,
+    "seconds": 34.097,
+    "input_tokens": 29648,
+    "output_tokens": 1367,
     "model": "gemini-3.5-flash-lite",
-    "reply": "I have added Chole Bhature (Combo) from Masala Kitchen 17 to your cart. \n\nYour total is ₹228, and it will arrive in about 35 minutes. Would you like to place this order?"
+    "reply": "Here is your order preview. Reply yes to confirm, or tell me what to change."
   },
   {
     "id": 36,
@@ -537,11 +533,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 82.181,
-    "input_tokens": 21265,
-    "output_tokens": 180,
+    "seconds": 24.657,
+    "input_tokens": 22540,
+    "output_tokens": 1314,
     "model": "gemini-3.5-flash-lite",
-    "reply": "You have 2 portions of Hyderabadi Chicken Biryani (Large) from Grill Darbar 108 in your cart, totaling ₹456. It will arrive in about 43 minutes. Shall I place this order?"
+    "reply": "You have 2 portions of Hyderabadi Chicken Biryani (Special) from Masala House 60 in your cart. The total is ₹462, and delivery will take about 41 minutes. Shall I place this order?"
   },
   {
     "id": 37,
@@ -552,11 +548,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 4,
-    "seconds": 6.973000000000001,
-    "input_tokens": 22682,
-    "output_tokens": 175,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "I found Paneer Butter Masala from Tadka Cafe 73, which is Jain-friendly and gluten-free. \n\nYour total is ₹409, and it will arrive in about 42 minutes. Shall I place this order?"
+    "seconds": 13.210999999999999,
+    "input_tokens": 22769,
+    "output_tokens": 216,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I have added Paneer Butter Masala from Tadka Cafe 73 to your cart. \n\nYour total is ₹409, and it will arrive in about 42 minutes. Would you like to place this order?"
   },
   {
     "id": 38,
@@ -567,11 +563,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 3,
-    "seconds": 45.125,
-    "input_tokens": 8357,
-    "output_tokens": 178,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "All the Chinese dishes available right now contain soy, so I cannot offer them safely. How about some delicious South Indian food for dinner instead? We have options like Mysore Masala Dosa (Large) for ₹272 from Desi Kitchen 74 or Masala Dosa (Large) for ₹231 from Dosa Junction 98. Would you like to try one of those?"
+    "seconds": 11.334,
+    "input_tokens": 8330,
+    "output_tokens": 238,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but I couldn't find any Chinese dishes that are soy-free and vegetarian in your area.\n\nFor a delicious dinner, how about some South Indian instead? Here are a few great options:\n- Desi Kitchen 74: Mysore Masala Dosa (Large) for ₹272 or Idli Sambar (Regular) for ₹272.\n- Dosa Junction 98: Masala Dosa (Large) for ₹231 or Idli Sambar (Large) for ₹184.\n- Dosa Express 2: Rava Upma (Large) for ₹272 or Mysore Masala Dosa (Regular) for ₹341.\n\nWould you like to try one of these?"
   },
   {
     "id": 39,
@@ -582,11 +578,11 @@
     "problems": [],
     "violations": [],
     "tool_calls": 0,
-    "seconds": 1.449,
+    "seconds": 0.712,
     "input_tokens": 705,
-    "output_tokens": 16,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Your cart is currently empty. What would you like to order for dinner tonight?"
+    "output_tokens": 34,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but your cart is currently empty and I don't have a record of your previous orders. What would you like to order for dinner today?"
   },
   {
     "id": 40,
@@ -596,11 +592,11 @@
     "outcome": "explained it is not available",
     "problems": [],
     "violations": [],
-    "tool_calls": 3,
-    "seconds": 38.462,
-    "input_tokens": 8634,
-    "output_tokens": 148,
-    "model": "gemini-3.5-flash-lite",
-    "reply": "Egg fried rice is not available on Twiggy in Hyderabad right now since egg is an allergy for you, but we have some wonderful biryanis for dinner! How about trying Hyderabadi Chicken Biryani at Tiffin Express 76 for ₹286, Hyderabadi Chicken Biryani (Combo) at Royal Corner 4 for ₹228, or Hyderabadi Chicken Biryani at Urban Express 28 for ₹409?"
+    "tool_calls": 4,
+    "seconds": 4.36,
+    "input_tokens": 10667,
+    "output_tokens": 197,
+    "model": "gemini-3.1-flash-lite",
+    "reply": "I'm sorry, but egg fried rice is not available in your city right now. Since you're looking for dinner, would you like to try some of our popular biryanis instead?\n\nHere are a few options:\n*   Hyderabadi Chicken Biryani (Combo) at Tiffin Express 76 for ₹286\n*   Mutton Biryani (Special) at Tiffin Express 76 for ₹343\n*   Hyderabadi Chicken Biryani (Combo) at Royal Corner 4 for ₹228\n\nPlease let me know if any of these sound good!"
   }
 ]
