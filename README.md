@@ -1,0 +1,95 @@
+# Twiggy Genie
+
+Order food from any AI assistant over MCP, or from Twiggy's own chat. Built for India AI Open, Round 2 (AI Engineer, Build).
+
+- **Live app:** ADD_YOUR_LIVE_LINK
+- **MCP endpoint:** ADD_YOUR_LIVE_LINK/mcp (Streamable HTTP, bearer token)
+
+Three pieces run in one Node app: the commerce API, the MCP server and the Genie web agent. Genie uses the same MCP tools as outside assistants. See [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Get a test token
+
+```bash
+curl -X POST ADD_YOUR_LIVE_LINK/api/eval/token -H "Content-Type: application/json" \
+  -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
+# {"token":"twg_...","user_id":"..."}
+```
+
+Every call creates a new user with that profile. The token works as the MCP bearer token for 7 days. Signed-in users can also create a token under **Connect an assistant**.
+
+## Connect a client
+
+**Cursor** (`.cursor/mcp.json`):
+
+```json
+{ "mcpServers": { "twiggy": { "url": "ADD_YOUR_LIVE_LINK/mcp", "headers": { "Authorization": "Bearer twg_..." } } } }
+```
+
+**Claude Desktop** (`claude_desktop_config.json`), through the `mcp-remote` bridge:
+
+```json
+{ "mcpServers": { "twiggy": { "command": "npx", "args": ["-y", "mcp-remote", "ADD_YOUR_LIVE_LINK/mcp", "--header", "Authorization:${AUTH}"], "env": { "AUTH": "Bearer twg_..." } } } }
+```
+
+**MCP Inspector:**
+
+```bash
+npx @modelcontextprotocol/inspector --cli ADD_YOUR_LIVE_LINK/mcp --transport http --header "Authorization: Bearer twg_..." --method tools/list
+```
+
+## Run it locally
+
+Needs Node 22 or newer. No database setup: without `DATABASE_URL` it uses an embedded Postgres in `.pgdata`.
+
+```bash
+npm install
+cp .env.example .env     # then set LLM_API_KEY
+npm run build
+npm start                # http://localhost:3000
+```
+
+`npm run dev` gives live reload on http://localhost:5173. `npm test` runs the test suite, which needs no key.
+
+## Tools
+
+| Tool | What it does |
+| --- | --- |
+| `search_restaurants` | Filters by dish, cuisine, price, spice, rating and ETA. Returns only dishes safe for the user, and says why when nothing fits |
+| `get_menu` | Full menu, each dish marked allowed or blocked with the reason |
+| `add_to_cart` | Add, set a quantity, or remove (`mode: "set"`, `quantity: 0`) |
+| `view_cart` | The current cart |
+| `preview_order` | Checks everything and returns a `confirmation_id` valid for 10 minutes |
+| `place_order` | Needs that id. Above ₹2,000 it returns a second id that needs a new yes |
+| `track_order`, `cancel_order` | Live status; cancel until the kitchen starts |
+
+## Evals
+
+`npm run eval` runs the sample intents against the running app: real HTTP, real model, real orders. It checks carts and orders against the raw dataset, not against Genie's words. Use `-- --limit 25`, `-- --ids 5,6` or `-- --base https://...` to change what runs.
+
+<!-- EVAL:START -->
+Not run yet. `npm run eval` fills in this section.
+<!-- EVAL:END -->
+
+How to read it:
+
+- Some requests cannot be met from the dataset: no chicken biryani in Delhi or Pune, no paneer biryani in Pune, no safe dessert under ₹150 in Mumbai or Hyderabad, no soy-free Chinese dish anywhere, and no "Spice House 7". There, saying so honestly (or getting a yes for a safe alternative) counts as success.
+- If Genie asks a question on a request that had enough detail, the simulated user answers once: "You choose the best one for me".
+- Latency covers all turns of an intent and includes waits caused by rate limits. Cost uses list prices, even on a free tier.
+
+## Decisions worth knowing
+
+- **Open or closed** follows the dataset's `is_open`. Set `ENFORCE_OPEN_HOURS=true` to also enforce `open_hours`.
+- **Totals are dish prices only.** The dataset has no fees or taxes, so none are invented.
+- **The profile budget warns; it does not block.** A limit said in the chat ("under ₹300") is enforced on the total.
+- **ETA** = slowest dish + distance × 1.3 at 22 km/h. Without an exact location, the city centre is the delivery point.
+- **`/api/eval/token` is public** because the brief asks for it. It only creates throwaway users.
+
+## Extras
+
+Streaming replies with a tool trace, "my usual" from past orders, live order tracking over SSE, voice in and out, Hinglish, and ideas by time of day.
+
+## Deploy
+
+`render.yaml` describes the service. Create a Postgres database (for example on Neon), then set `DATABASE_URL` and `LLM_API_KEY` on the host. Tables and data load on first start.
+
+Built with AI coding tools, as the competition allows.
