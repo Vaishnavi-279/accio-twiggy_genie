@@ -2,15 +2,15 @@
 
 Order food from any AI assistant over MCP, or from Twiggy's own chat. Built for India AI Open, Round 2 (AI Engineer, Build).
 
-- **Live app:** ADD_YOUR_LIVE_LINK
-- **MCP endpoint:** ADD_YOUR_LIVE_LINK/mcp (Streamable HTTP, bearer token)
+- **Live app:** https://twiggy-genie-afrb.onrender.com
+- **MCP endpoint:** https://twiggy-genie-afrb.onrender.com/mcp (Streamable HTTP, bearer token)
 
 Three pieces run in one Node app: the commerce API, the MCP server and the Genie web agent. Genie uses the same MCP tools as outside assistants. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## Get a test token
 
 ```bash
-curl -X POST ADD_YOUR_LIVE_LINK/api/eval/token -H "Content-Type: application/json" \
+curl -X POST https://twiggy-genie-afrb.onrender.com/api/eval/token -H "Content-Type: application/json" \
   -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
 # {"token":"twg_...","user_id":"..."}
 ```
@@ -22,19 +22,19 @@ Every call creates a new user with that profile. The token works as the MCP bear
 **Cursor** (`.cursor/mcp.json`):
 
 ```json
-{ "mcpServers": { "twiggy": { "url": "ADD_YOUR_LIVE_LINK/mcp", "headers": { "Authorization": "Bearer twg_..." } } } }
+{ "mcpServers": { "twiggy": { "url": "https://twiggy-genie-afrb.onrender.com/mcp", "headers": { "Authorization": "Bearer twg_..." } } } }
 ```
 
 **Claude Desktop** (`claude_desktop_config.json`), through the `mcp-remote` bridge:
 
 ```json
-{ "mcpServers": { "twiggy": { "command": "npx", "args": ["-y", "mcp-remote", "ADD_YOUR_LIVE_LINK/mcp", "--header", "Authorization:${AUTH}"], "env": { "AUTH": "Bearer twg_..." } } } }
+{ "mcpServers": { "twiggy": { "command": "npx", "args": ["-y", "mcp-remote", "https://twiggy-genie-afrb.onrender.com/mcp", "--header", "Authorization:${AUTH}"], "env": { "AUTH": "Bearer twg_..." } } } }
 ```
 
 **MCP Inspector:**
 
 ```bash
-npx @modelcontextprotocol/inspector --cli ADD_YOUR_LIVE_LINK/mcp --transport http --header "Authorization: Bearer twg_..." --method tools/list
+npx @modelcontextprotocol/inspector --cli https://twiggy-genie-afrb.onrender.com/mcp --transport http --header "Authorization: Bearer twg_..." --method tools/list
 ```
 
 ## Run it locally
