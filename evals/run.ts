@@ -3,6 +3,7 @@
  *   npm run eval                                   all 40 intents on http://localhost:3000
  *   npm run eval -- --base https://my-app.com --limit 25 --pause 5
  *   npm run eval -- --ids 1,5,6                    only some
+ *   npm run eval -- --parallel 3                   three intents at a time (each has its own user)
  *
  * The checks read the cart and order records and compare them with the raw dataset files. They do not trust
  * Genie's words, and they do not reuse the server's own rule code, so a bug there cannot hide itself.
@@ -14,6 +15,7 @@ const arg = (n: string, d: string) => { const i = process.argv.indexOf(`--${n}`)
 const BASE = arg("base", "http://localhost:3000").replace(/\/$/, "");
 const LIMIT = Number(arg("limit", "40"));
 const PAUSE = Number(arg("pause", "4")); // seconds between intents, to stay under free-tier limits
+const PARALLEL = Math.max(1, Number(arg("parallel", "1")));
 const IDS = arg("ids", "").split(",").filter(Boolean).map(Number);
 const PRICE_IN = Number(process.env.LLM_PRICE_IN ?? 0), PRICE_OUT = Number(process.env.LLM_PRICE_OUT ?? 0);
 
@@ -118,19 +120,24 @@ async function runIntent(it: Intent): Promise<Result> {
 // ---------- run and report ----------
 const chosen = IDS.length ? intents.filter((i) => IDS.includes(i.id)) : intents.slice(0, LIMIT);
 const results: Result[] = [];
-for (const it of chosen) {
+let next = 0;
+async function worker() {
+ while (next < chosen.length) {
+  const at = next++, it = chosen[at];
   const r = await runIntent(it);
-  results.push(r);
+  results[at] = r; // keeps the report in intent order
   console.log(`${r.pass ? "PASS" : "FAIL"} #${r.id} ${r.city}: "${r.text}" -> ${r.outcome}${[...r.problems, ...r.violations].map((p) => `\n     ${p}`).join("")}`);
-  if (it !== chosen.at(-1)) await new Promise((x) => setTimeout(x, PAUSE * 1000));
+  if (next < chosen.length) await new Promise((x) => setTimeout(x, PAUSE * 1000));
+ }
 }
+await Promise.all(Array.from({ length: PARALLEL }, worker));
 const n = results.length, sum = (f: (r: Result) => number) => results.reduce((s, r) => s + f(r), 0);
 const sorted = results.map((r) => r.seconds).sort((a, b) => a - b);
 const usd = (sum((r) => r.input_tokens) * PRICE_IN + sum((r) => r.output_tokens) * PRICE_OUT) / 1e6;
 const passed = sum((r) => +r.pass);
 const table = `| Metric | Result |
 | --- | --- |
-| Run | ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC, ${[...new Set(results.map((r) => r.model).filter(Boolean))].join(", ") || "no model"} |
+| Run | ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC, ${[...new Set(results.map((r) => r.model).filter(Boolean))].join(", ") || "no model"}${PARALLEL > 1 ? `, ${PARALLEL} at a time` : ""} |
 | Task success | ${passed} of ${n} (${Math.round((100 * passed) / n)}%) |
 | Constraint violations | ${sum((r) => r.violations.length)} |
 | Average tool calls per intent | ${(sum((r) => r.tool_calls) / n).toFixed(1)} |

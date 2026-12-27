@@ -67,7 +67,20 @@ npm start                # http://localhost:3000
 `npm run eval` runs the sample intents against the running app: real HTTP, real model, real orders. It checks carts and orders against the raw dataset, not against Genie's words. Use `-- --limit 25`, `-- --ids 5,6` or `-- --base https://...` to change what runs.
 
 <!-- EVAL:START -->
-Not run yet. `npm run eval` fills in this section.
+| Metric | Result |
+| --- | --- |
+| Run | 2026-12-27 16:08 UTC, gemini-3.5-flash-lite, 3 at a time |
+| Task success | 38 of 40 (95%) |
+| Constraint violations | 0 |
+| Average tool calls per intent | 2.6 |
+| Latency per intent, all turns | median 21.1 s, slowest 263.9 s |
+| Cost per intent at list price | $0.00376 (total $0.1503) |
+
+Failures:
+
+- #16 "jain food, gluten free" (Hyderabad): error: Genie's AI model is busy or unavailable. Please try again in a minute.
+- #17 "chinese food, I am allergic to soy" (Pune): error: Genie's AI model is busy or unavailable. Please try again in a minute.
+
 <!-- EVAL:END -->
 
 How to read it:
