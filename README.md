@@ -103,6 +103,6 @@ Streaming replies with a tool trace, "my usual" from past orders, live order tra
 
 ## Deploy
 
-`render.yaml` describes the service. Create a Postgres database (for example on Neon), then set `DATABASE_URL` and `LLM_API_KEY` on the host. Tables and data load on first start.
+`render.yaml` describes the service. Create a Postgres database (for example on Neon), then set `DATABASE_URL`, `LLM_API_KEY`, `LLM_BACKUP1_API_KEY` (Gemini) and `LLM_BACKUP2_API_KEY` (OpenRouter) on the host. The backups are optional: Genie moves to the next model when one is out of quota, silent for 12 seconds or down. Tables and data load on first start.
 
 Built with AI coding tools, as the competition allows.

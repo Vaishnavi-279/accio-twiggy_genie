@@ -30,6 +30,8 @@ beforeAll(async () => {
   vi.stubEnv("LLM_API_KEY", "test");
   vi.stubEnv("LLM_BASE_URL", `http://127.0.0.1:${(llm.address() as AddressInfo).port}/v1`);
   vi.stubEnv("LLM_MODEL", "first,second");
+  vi.stubEnv("LLM_BACKUP1_API_KEY", ""); // never reach real services from a developer's .env
+  vi.stubEnv("LLM_BACKUP2_API_KEY", "");
   s = await (await import("./helpers.ts")).startServer();
 }, 60_000);
 afterAll(async () => { await s.stop(); llm.close(); });

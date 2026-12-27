@@ -7,5 +7,5 @@ const db = await openDb();
 startSimulator(db);
 createApp(db).listen(config.port, () => {
   console.log(`Twiggy is running on http://localhost:${config.port}  (MCP at /mcp)`);
-  console.log(`Database: ${config.databaseUrl ? "Postgres" : "embedded (local only)"}. Genie: ${config.llm.apiKey ? config.llm.models.join(" -> ") : "OFF, set LLM_API_KEY"}`);
+  console.log(`Database: ${config.databaseUrl ? "Postgres" : "embedded (local only)"}. Genie: ${config.llm.options.length ? config.llm.options.map((o) => o.model).join(" -> ") : "OFF, set LLM_API_KEY"}`);
 });

@@ -50,7 +50,7 @@ export function createApp(db: Db) {
   app.use(express.json({ limit: "200kb" }));
   const user = auth.requireUser(db, { allowCookie: true });
 
-  app.get("/healthz", async (_q, res) => { await db.query("select 1"); res.json({ ok: true, genie: !!config.llm.apiKey }); });
+  app.get("/healthz", async (_q, res) => { await db.query("select 1"); res.json({ ok: true, genie: config.llm.options.length > 0 }); });
 
   // ---- MCP server and the organisers' test-token contract ----
   app.use("/mcp", mcpRouter(db));
